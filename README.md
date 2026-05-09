@@ -2,7 +2,7 @@
 
 This repository contains various Python scripts and notes from AI learning sessions.
 
-## Chat-Claude.py
+## chat_claude.py
 
 A simple Python script to interact with Anthropic's Claude AI model via the command line.
 
@@ -19,12 +19,12 @@ A simple Python script to interact with Anthropic's Claude AI model via the comm
 ### Setup
 1. Clone this repository
 2. Install dependencies: `pip install anthropic`
-3. Replace `'your_api_key_here'` in `chat-claude.py` with your actual Anthropic API key
+3. Replace `'your_api_key_here'` in `chat_claude.py` with your actual Anthropic API key
 
 ### Usage
 Run the script:
 ```
-python chat-claude.py
+python chat_claude.py
 ```
 Enter your question when prompted, and the script will display Claude's response.
 
